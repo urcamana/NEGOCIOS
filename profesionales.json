@@ -195,8 +195,36 @@
     "infoExtra": false,
     "info": "."
   },
-  {
+{
     "id": 15,
+    "nombre": "Awana",
+    "descripcion": "Venta de Aromatizantes, tejidos a crochet, diseños en tela. - Awana.Pg Instagram,facebook y TIk tok",
+    "rubro": "Artesania",
+    "link": "https://wa.me/5493751507228?text=¡Hola!%20Vi%20tu%20publicidad%20en%20la%20web%20de%20Me%20mata%20limon.%20Me%20interesan%20tus%20productos.",
+    "actualizado": "2026-11-14",
+    "preferencia": 0,
+    "recomendado": false,
+    "ubicacion": false,
+    "mapa": "",
+    "infoExtra": false,
+    "info": "."
+  },
+{
+    "id": 16,
+    "nombre": "Brigada Frío",
+    "descripcion": "Tecnico en instalacion y reparacion de Aires Acondicionados. BRIGADA frio al rescate de tu aire acondicionado!! En Eldorado y alrededores.",
+    "rubro": "Servicios",
+    "link": "https://wa.me/5493751345362?text=¡Hola!%20Vi%20tu%20publicidad%20en%20la%20web%20de%20Me%20mata%20limon.%20Me%20interesa%20tu%20servicio.",
+    "actualizado": "2026-11-14",
+    "preferencia": 0,
+    "recomendado": false,
+    "ubicacion": false,
+    "mapa": "",
+    "infoExtra": false,
+    "info": "."
+  },
+  {
+    "id": 17,
     "nombre": "Espacio Disponible 🔎",
     "descripcion": "Si queres aparecer en este listado gratuitamente escribinos y lo vamos a incorporar lo mas pronto posible!",
     "rubro": "Todos",
