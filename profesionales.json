@@ -223,8 +223,22 @@
     "infoExtra": false,
     "info": "."
   },
-  {
+{
     "id": 17,
+    "nombre": "Chuchis Store",
+    "descripcion": "Tienda online; con envíos a domicilio gratis dentro de Eldorado o punto de encuentro km10. Cuento con catálogo. Instagram @chuchis__store",
+    "rubro": "Belleza y cuidado personal",
+    "link": "https://wa.me/5493751243360?text=¡Hola!%20Vi%20tu%20publicidad%20en%20la%20web%20de%20Me%20mata%20limon.%20Me%20interesan%20tus%20productos.",
+    "actualizado": "2026-12-02",
+    "preferencia": 0,
+    "recomendado": false,
+    "ubicacion": false,
+    "mapa": "",
+    "infoExtra": false,
+    "info": "."
+  },
+  {
+    "id": 18,
     "nombre": "Espacio Disponible 🔎",
     "descripcion": "Si queres aparecer en este listado gratuitamente escribinos y lo vamos a incorporar lo mas pronto posible!",
     "rubro": "Todos",
